@@ -1,10 +1,10 @@
 # Name
 
-bf-gcc - Inject Byfl instrumentation while compiling a program
+bf-gfortran - Inject Byfl instrumentation while compiling a program
 
 # Synopsis
 
-bf-gcc
+bf-gfortran
 \[**-bf-by-func**\]
 \[**-bf-call-stack**\]
 \[**-bf-data-structs**\]
@@ -24,12 +24,12 @@ bf-gcc
 \[**-bf-libdir**=_path/to/byfl/lib/_\]
 \[**-bf-plugin**=_path/to/bytesflops.so_\]
 \[**-bf-disable**=_feature_\]
-\[_gcc\_options_...\]
+\[_gfortran\_options_...\]
 \[_file_...\]
 
 # Description
 
-**bf-gcc** is the Byfl project's C compiler.  It compiles C code,
+**bf-gfortran** is the Byfl project's Fortran compiler.  It compiles Fortran code,
 instrumenting it to report various _software_ performance counters at
 execution time.  Software performance counters are analogous to the
 hardware performance counters provided by modern processors but
@@ -37,7 +37,7 @@ measure program execution in a hardware-independent fashion.  That is,
 users can expect to observe the same measurements across different
 processor architectures.
 
-**bf-gcc** works by using the GCC DragonEgg plugin to convert GCC's
+**bf-gfortran** works by using the GCC DragonEgg plugin to convert GCC's
 internal representation to LLVM's, instrumenting that with Byfl, and
 finally using Clang to generate a native executable.
 
@@ -101,7 +101,7 @@ finally using Clang to generate a native executable.
 
 - **-bf-verbose**
 
-    Make **bf-gcc** output all of the helper programs it calls.
+    Make **bf-gfortran** output all of the helper programs it calls.
 
 - **-bf-static**
 
@@ -109,28 +109,28 @@ finally using Clang to generate a native executable.
 
 - **-bf-dragonegg**=_path/to/dragonegg.so_
 
-    Point **bf-gcc** to the DragonEgg plugin.
+    Point **bf-gfortran** to the DragonEgg plugin.
 
 - **-bf-libdir**=_path/to/byfl/lib/_
 
-    Point **bf-gcc** to the directory containing the Byfl library
+    Point **bf-gfortran** to the directory containing the Byfl library
     (`libbyfl.a` or `libbyfl.so`).
 
 - **-bf-plugin**=_path/to/bytesflops.so_
 
-    Point **bf-gcc** to the Byfl plugin (`bytesflops.so`).
+    Point **bf-gfortran** to the Byfl plugin (`bytesflops.so`).
 
 - **-bf-disable**=_feature_
 
-    Disable certain aspects of **bf-gcc**'s operation.
+    Disable certain aspects of **bf-gfortran**'s operation.
 
-In addition, **bf-gcc** accepts all of the common **gcc** options.
+In addition, **bf-gfortran** accepts all of the common **gfortran** options.
 
 # Examples
 
-The simplest usage of **bf-gcc** is to compile just like with **gcc**:
+The simplest usage of **bf-gfortran** is to compile just like with **gfortran**:
 
-    bf-gcc -O2 -g -o myprog myprog.c
+    bf-gfortran -O2 -g -o myprog myprog.f90
 
 The resulting `myprog` executable will output a basic set of
 performance information at the end of the run.
@@ -138,14 +138,14 @@ performance information at the end of the run.
 More performance information can be requested -- at the cost of slower
 execution and a larger memory footprint:
 
-    bf-gcc -bf-by-func -bf-types -bf-inst-mix -bf-vectors \
-      -bf-mem-footprint -O2 -g -o myprog myprog.c
+    bf-gfortran -bf-by-func -bf-types -bf-inst-mix -bf-vectors \
+      -bf-mem-footprint -O2 -g -o myprog myprog.f90
 
 # Environment
 
 - `BF_OPTS`
 
-    Provide a space-separated list of **bf-gcc** command-line arguments.
+    Provide a space-separated list of **bf-gfortran** command-line arguments.
 
 - `BF_PREFIX`
 
@@ -157,17 +157,17 @@ execution and a larger memory footprint:
     Specify the name of a `.byfl` file to which to write detailed Byfl
     output in binary format.
 
-- `BF_GCC`
+- `BF_GFORTRAN`
 
-    Wrap the specified compiler instead of **gcc**.
+    Wrap the specified compiler instead of **gfortran**.
 
 `BF_OPTS` is used at compile time.  Command-line arguments take
 precedence over those read from the `BF_OPTS` environment variable.
 The advantage of using the environment variable, however, is that a
 user can rebuild a project with different sets of performance counters
 without having to modify the project's `Makefile`s (or analogue in
-another build system) beyond an initial modification to use **bf-gcc**
-as the C compiler.
+another build system) beyond an initial modification to use **bf-gfortran**
+as the Fortran compiler.
 
 `BF_PREFIX` is used at run time.  An important characteristic of the
 `BF_PREFIX` environment variable is that it honors POSIX shell-style
@@ -254,24 +254,24 @@ option can be one of the following:
 
 - `dragonegg`
 
-    Disable DragonEgg entirely -- and hence all **bf-gcc** functionality --
-    and transfer control to the underlying **gcc** compiler.
+    Disable DragonEgg entirely -- and hence all **bf-gfortran** functionality --
+    and transfer control to the underlying **gfortran** compiler.
 
-That is, if **bf-gcc** fails to compile or link an application, try
+That is, if **bf-gfortran** fails to compile or link an application, try
 disabling first `byfl`, then `bitcode`, and finally `dragonegg` to
 identify where the problem lies.
 
 The Byfl plugin proper (`bytesflops.so`) honors all of the
 command-line options listed above except **-bf-verbose**,
 **-bf-static**, and **-bf-disable**.  Those options are specific to the
-**bf-gcc** script.
+**bf-gfortran** script.
 
 ## Selective instrumentation
 
 The simplest way to instrument only part of a program is at the module
-level.  That is, compile the "interesting" modules with **bf-gcc** and
-the rest with **gcc** (and link with **bf-gcc** to pull in the Byfl
-run-time library).  However, **bf-gcc** also supports inserting
+level.  That is, compile the "interesting" modules with **bf-gfortran** and
+the rest with **gfortran** (and link with **bf-gfortran** to pull in the Byfl
+run-time library).  However, **bf-gfortran** also supports inserting
 programmer-defined "calipers" into the code.  These can not only
 selectively enable and disable performance counters but can also
 distinguish blocks of code with a program-defined tag.  To enable this
@@ -296,19 +296,19 @@ block).  Consequently, a typical definition is for
 the application to assign to that global variable at various points in
 the code.
 - `bf_categorize_counters()` works only when **-bf-every-bb** is
-specified.  (**bf-gcc** issues a warning message if the function is
+specified.  (**bf-gfortran** issues a warning message if the function is
 defined but the option is not specified.)  If the user is not
 interested in seeing per-basic-block counters, these can be
 effectively disabled by specified a large argument to **-bf-merge-bb**
 (e.g., `-bf-merge-bb=18446744073709551615`).
-- Because **bf-gcc** instruments code at compile time while
+- Because **bf-gfortran** instruments code at compile time while
 `bf_categorize_counters()` works at run time, the implication is that
 returning `NULL` still pays a performance penalty relative to
 uninstrumented code.
 
 ## Compiler optimizations
 
-**bf-gcc** first optimizes using the user-specified optimization level
+**bf-gfortran** first optimizes using the user-specified optimization level
 (e.g., **-O2**), then instruments the code with Byfl, and finally
 optimizes again at **-O3** to speed up execution.  This final
 optimization step does not affect the counter values that Byfl
@@ -318,8 +318,8 @@ Byfl itself.
 
 # Files
 
-**bf-gcc** is a script that invokes a number of other programs: **ar**,
-**as**, **clang**, **gcc** (with the `dragonegg.so` plugin), **llc**,
+**bf-gfortran** is a script that invokes a number of other programs: **ar**,
+**as**, **clang**, **gfortran** (with the `dragonegg.so` plugin), **llc**,
 **llvm-as**, **objcopy**, and **opt**.
 
 # Bugs
@@ -333,5 +333,5 @@ Scott Pakin, _pakin@lanl.gov_
 
 # See also
 
-gcc(1), clang(1),
+gfortran(1), clang(1),
 [the Byfl home page](https://github.com/losalamos/Byfl)
