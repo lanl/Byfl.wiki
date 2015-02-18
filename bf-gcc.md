@@ -22,6 +22,7 @@ bf-gcc
 \[**-bf-static**\]
 \[**-bf-dragonegg**=_path/to/dragonegg.so_\]
 \[**-bf-libdir**=_path/to/byfl/lib/_\]
+\[**-bf-plugin**=_path/to/bytesflops.so_\]
 \[**-bf-disable**=_feature_\]
 \[_gcc\_options_...\]
 \[_file_...\]
@@ -115,6 +116,10 @@ finally using Clang to generate a native executable.
     Point **bf-gcc** to the directory containing the Byfl library
     (`libbyfl.a` or `libbyfl.so`).
 
+- **-bf-plugin**=_path/to/bytesflops.so_
+
+    Point **bf-gcc** to the Byfl plugin (`bytesflops.so`).
+
 - **-bf-disable**=_feature_
 
     Disable certain aspects of **bf-gcc**'s operation.
@@ -125,9 +130,7 @@ In addition, **bf-gcc** accepts all of the common **gcc** options.
 
 The simplest usage of **bf-gcc** is to compile just like with **gcc**:
 
-```bash
-bf-gcc -O2 -g -o myprog myprog.c
-```
+    bf-gcc -O2 -g -o myprog myprog.c
 
 The resulting `myprog` executable will output a basic set of
 performance information at the end of the run.
@@ -135,10 +138,8 @@ performance information at the end of the run.
 More performance information can be requested -- at the cost of slower
 execution and a larger memory footprint:
 
-```bash
-bf-gcc -bf-by-func -bf-types -bf-inst-mix -bf-vectors \
-  -bf-mem-footprint -O2 -g -o myprog myprog.c
-```
+    bf-gcc -bf-by-func -bf-types -bf-inst-mix -bf-vectors \
+      -bf-mem-footprint -O2 -g -o myprog myprog.c
 
 # Environment
 
@@ -181,9 +182,7 @@ Although the characters `|`, `&`, `;`, `<`, `>`, `(`,
 `BF_PREFIX` does support backquoted-command evaluation, and the child
 command can contain those characters, as in
 
-```bash
-BF_PREFIX='`if true; then (echo YES; echo MAYBE); else echo NO; fi`'
-```
+    BF_PREFIX='`if true; then (echo YES; echo MAYBE); else echo NO; fi`'
 
 (which prefixes each line with `YES MAYBE`).
 
