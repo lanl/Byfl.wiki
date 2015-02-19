@@ -11,9 +11,9 @@ following contents::
 
     bfbin_module = Extension('_bfbin',
                              sources              = ["bfbin-swig_wrap.c"],
-                             include_dirs         = ["/tmp/bytesflops/include"],
-                             library_dirs         = ["/tmp/bytesflops/lib"],
-                             runtime_library_dirs = ["/tmp/bytesflops/lib"],
+                             include_dirs         = ["/usr/local/include"],
+                             library_dirs         = ["/usr/local/lib"],
+                             runtime_library_dirs = ["/usr/local/lib"],
                              libraries            = ["bfbin-swig"])
 
     setup(name = 'bfbin',
@@ -28,7 +28,7 @@ Then, follow the `SWIG documentation <http://www.swig.org/doc.html>`_
 guideliness on how to build a Python module.  The following command
 should work::
 
-    $ swig -python -o bfbin-swig_wrap.c /tmp/bytesflops/include/byfl/bfbin-swig.h
+    $ swig -python -o bfbin-swig_wrap.c /usr/local/include/byfl/bfbin-swig.h
     $ python setup.py install
 
 After that, you ought to be able to run ``bfbin2py``.
