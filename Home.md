@@ -4,7 +4,8 @@ Byfl documentation
 Introductory material
 ---------------------
 
-* [README file](https://github.com/losalamos/Byfl/blob/master/README.md)
+  * [README file](https://github.com/losalamos/Byfl/blob/master/README.md)
+  * [Installation instructions](https://github.com/losalamos/Byfl/blob/master/INSTALL.md)
 
 Compiler wrapper scripts
 ------------------------
