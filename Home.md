@@ -1,29 +1,33 @@
 Byfl documentation
 ==================
 
-* Introductory material
-  - [README file](https://github.com/losalamos/Byfl/blob/master/README.md)
+Introductory material
+---------------------
 
-* Compiler wrapper scripts
+* [README file](https://github.com/losalamos/Byfl/blob/master/README.md)
 
-  These all contain pretty much the same information.  Take your pick.
+Compiler wrapper scripts
+------------------------
 
-  - [`bf-gcc`](https://github.com/losalamos/Byfl/wiki/bf-gcc) wraps the GNU C compiler.
-  - [`bf-g++`](https://github.com/losalamos/Byfl/wiki/bf-g--) wraps the GNU C++ compiler.
-  - [`bf-gfortran`](https://github.com/losalamos/Byfl/wiki/bf-gfortran) wraps the GNU Fortran compiler.
-  - [`bf-gccgo`](https://github.com/losalamos/Byfl/wiki/bf-gccgo) wraps the GNU Go compiler.
+These all contain pretty much the same information.  Take your pick.
 
-* Output postprocessors
+  * [`bf-gcc`](https://github.com/losalamos/Byfl/wiki/bf-gcc) wraps the GNU C compiler.
+  * [`bf-g++`](https://github.com/losalamos/Byfl/wiki/bf-g--) wraps the GNU C++ compiler.
+  * [`bf-gfortran`](https://github.com/losalamos/Byfl/wiki/bf-gfortran) wraps the GNU Fortran compiler.
+  * [`bf-gccgo`](https://github.com/losalamos/Byfl/wiki/bf-gccgo) wraps the GNU Go compiler.
 
-  Byfl programs generate a binary `.byfl` file as output.  The following programs convert `.byfl` files to various other formats:
+Output postprocessors
+---------------------
 
-  - [`bfbin2xmlss`](https://github.com/losalamos/Byfl/wiki/bfbin2xmlss) converts a `.byfl` file to a formatted [XML Spreadsheet](https://msdn.microsoft.com/en-us/library/aa140066(office.10).aspx) spreadsheet that can be imported into LibreOffice Calc, Microsoft Excel 2003+, and Numbers for Mac.
-  - [`bfbin2csv`](https://github.com/losalamos/Byfl/wiki/bfbin2csv) outputs a `.byfl` file in [comma-separated value](http://en.wikipedia.org/wiki/Comma-separated_values) format for ease of parsing
-  - [`bfbin2sqlite3`](https://github.com/losalamos/Byfl/wiki/bfbin2sqlite3) converts a `.byfl` file to a [SQLite 3](http://www.sqlite.org/) database.  SQLite 3 databases are standalone files that can be used as is or imported into a heavyweight database management system.
-  - [`bfbin2hdf5`](https://github.com/losalamos/Byfl/wiki/bfbin2hdf5) recodes a `.byfl` file in [HDF5](http://www.hdfgroup.org/HDF5/) format, a format often used for scientific data.
+Byfl programs generate a binary `.byfl` file as output.  The following programs convert `.byfl` files to various other formats:
 
-  All of the above are implemented using a callback-based API that Byfl provides.  The API includes a single C function that parses a `.byfl` file and calls user-defined functions for each table, column header, and data value it encounters.  You can use the API to write your own `.byfl` output postprocessors.
+  * [`bfbin2xmlss`](https://github.com/losalamos/Byfl/wiki/bfbin2xmlss) converts a `.byfl` file to a formatted <a href="https://msdn.microsoft.com/en-us/library/aa140066(office.10).aspx">XML Spreadsheet</a> spreadsheet that can be imported into LibreOffice Calc, Microsoft Excel 2003+, and Numbers for Mac.
+  * [`bfbin2csv`](https://github.com/losalamos/Byfl/wiki/bfbin2csv) outputs a `.byfl` file in [comma-separated value](http://en.wikipedia.org/wiki/Comma-separated_values) format for ease of parsing
+  * [`bfbin2sqlite3`](https://github.com/losalamos/Byfl/wiki/bfbin2sqlite3) converts a `.byfl` file to a [SQLite 3](http://www.sqlite.org/) database.  SQLite 3 databases are standalone files that can be used as is or imported into a heavyweight database management system.
+  * [`bfbin2hdf5`](https://github.com/losalamos/Byfl/wiki/bfbin2hdf5) recodes a `.byfl` file in [HDF5](http://www.hdfgroup.org/HDF5/) format, a format often used for scientific data.
 
-  - [`bf_process_byfl_file`](https://github.com/losalamos/Byfl/wiki/bf_process_byfl_file)
+All of the above are implemented using a callback-based API that Byfl provides.  The API includes a single C function that parses a `.byfl` file and calls user-defined functions for each table, column header, and data value it encounters.  You can use the API to write your own `.byfl` output postprocessors.
 
-  [SWIG](http://www.swig.org/) wrappers are installed if SWIG is available.  These let you write `.byfl` postprocessors in a variety of scripting languages.
+  * [`bf_process_byfl_file`](https://github.com/losalamos/Byfl/wiki/bf_process_byfl_file)
+
+[SWIG](http://www.swig.org/) wrappers are installed if SWIG is available.  These let you write `.byfl` postprocessors in a variety of scripting languages.
