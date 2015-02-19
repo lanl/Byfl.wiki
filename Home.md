@@ -34,3 +34,10 @@ All of the above are implemented using a callback-based API that Byfl provides. 
 [SWIG](http://www.swig.org/) wrappers are installed if SWIG is available.  These let you write `.byfl` postprocessors in a variety of scripting languages.  The SWIG version of the Byfl API is not based on callbacks because SWIG doesn't currently support callback functions.  The following example shows how to process a `.byfl` file from Python:
 
   * `bfbin2py` [installation instructions](https://github.com/losalamos/Byfl/wiki/bfbin2py) and [Python script](https://github.com/losalamos/Byfl/blob/master/tools/postproc/bfbin2py.in)
+
+Publications
+------------
+
+So far, the only Byfl publication is the following extended abstract:
+
+  * Scott Pakin and Patrick McCormick, "Hardware-independent application characterization". _2013 IEEE International Symposium on Workload Characterization (IISWC)_, Portland, Oregon, USA, 22-24 Sept. 2013, pp. 111-112. ISBN: 978-1-4799-0553-9, DOI: [10.1109/IISWC.2013.6704676](http://dx.doi.org/10.1109/IISWC.2013.6704676).
