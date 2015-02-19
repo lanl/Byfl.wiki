@@ -30,6 +30,6 @@ All of the above are implemented using a callback-based API that Byfl provides. 
 
   * [`bf_process_byfl_file`](https://github.com/losalamos/Byfl/wiki/bf_process_byfl_file)
 
-[SWIG](http://www.swig.org/) wrappers are installed if SWIG is available.  These let you write `.byfl` postprocessors in a variety of scripting languages.  The following example shows how to process a `.byfl` file from Python:
+[SWIG](http://www.swig.org/) wrappers are installed if SWIG is available.  These let you write `.byfl` postprocessors in a variety of scripting languages.  The SWIG version of the Byfl API is not based on callbacks because SWIG doesn't currently support callback functions.  The following example shows how to process a `.byfl` file from Python:
 
-  * `bfbin2py` [documentation](https://github.com/losalamos/Byfl/wiki/bfbin2py) and [script source code](https://github.com/losalamos/Byfl/blob/master/tools/postproc/bfbin2py.in)
+  * `bfbin2py` [installation instructions](https://github.com/losalamos/Byfl/wiki/bfbin2py) and [script](https://github.com/losalamos/Byfl/blob/master/tools/postproc/bfbin2py.in)
