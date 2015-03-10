@@ -38,6 +38,10 @@ All of the above are implemented using a callback-based API that Byfl provides. 
 Publications
 ------------
 
-So far, the only Byfl publication is the following extended abstract:
+Byfl is introduced in the following extended abstract:
 
   * Scott Pakin and Patrick McCormick, "Hardware-independent application characterization". _2013 IEEE International Symposium on Workload Characterization (IISWC)_, Portland, Oregon, USA, 22-24 Sept. 2013, pp. 111-112. ISBN: 978-1-4799-0553-9, DOI: [10.1109/IISWC.2013.6704676](http://dx.doi.org/10.1109/IISWC.2013.6704676).
+
+A cache model built using the Byfl infrastructure is described in the following workshop paper:
+
+  * Eric Anger, Sudhakar Yalamanchili, Scott Pakin, and Patrick McCormick, "Architecture-Independent Modeling of Intra-Node Data Movement". _2014 LLVM Compiler Infrastructure in HPC (LLVM-HPC)_, New Orleans, Lousiana, USA, 17 Nov. 2014, pp. 29-39. ISBN: 978-1-4799-7023-0 DOI: [10.1109/LLVM-HPC.2014.6](http://dx.doi.org/10.1109/LLVM-HPC.2014.6).
