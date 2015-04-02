@@ -19,6 +19,8 @@ These all contain pretty much the same information.  Take your pick.
   * [`bf-gfortran`](https://github.com/losalamos/Byfl/wiki/bf-gfortran) wraps the GNU Fortran compiler.
   * [`bf-gccgo`](https://github.com/losalamos/Byfl/wiki/bf-gccgo) wraps the GNU Go compiler.
 
+`bf-gcc`, `bf-g++`, `bf-gfortran`, and `bf-gccgo` all require the [DragonEgg](http://dragonegg.llvm.org/) plugin for GCC.  At the time of this writing (April 2015), DragonEgg appears to be a dead project; it doesn't work with newer GCC versions or newer LLVM versions.  Byfl doesn't install DragonEgg-based scripts unless it finds the DragonEgg plugin at configuration time so many of the scripts listed above will be absent from systems with newer GCC and LLVM installations.
+
 Output postprocessors
 ---------------------
 
