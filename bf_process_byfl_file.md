@@ -4,13 +4,11 @@ bf\_process\_byfl\_file - parse a Byfl binary output file
 
 # Synopsis
 
-```C
-#include <byfl/bfbin.h>
+    #include <byfl/bfbin.h>
 
-void bf_process_byfl_file (const char *byfl_filename,
-			   bfbin_callback_t *callback_list,
-			   void *user_data);
-```
+    void bf_process_byfl_file (const char *byfl_filename,
+                               bfbin_callback_t *callback_list,
+                               void *user_data);
 
 Link with _-lbfbin_.
 
@@ -57,28 +55,26 @@ normal file.  _callback\_list_ specifies the set of callback functions
 that **bf\_process\_byfl\_file()** can call.  It is of type
 _bfbin\_callback\_t_, which is declared as follows:
 
-```C
-typedef struct {
-  void (*error_cb)(void *user_data, const char *message);
+    typedef struct {
+      void (*error_cb)(void *user_data, const char *message);
 
-  void (*table_begin_basic_cb)(void *user_data, const char *name);
-  void (*table_end_basic_cb)(void *user_data);
-  void (*table_begin_keyval_cb)(void *user_data, const char *name);
-  void (*table_end_keyval_cb)(void *user_data);
+      void (*table_begin_basic_cb)(void *user_data, const char *name);
+      void (*table_end_basic_cb)(void *user_data);
+      void (*table_begin_keyval_cb)(void *user_data, const char *name);
+      void (*table_end_keyval_cb)(void *user_data);
 
-  void (*column_begin_cb)(void *user_data);
-  void (*column_uint64_cb)(void *user_data, const char *name);
-  void (*column_string_cb)(void *user_data, const char *name);
-  void (*column_bool_cb)(void *user_data, const char *name);
-  void (*column_end_cb)(void *user_data);
+      void (*column_begin_cb)(void *user_data);
+      void (*column_uint64_cb)(void *user_data, const char *name);
+      void (*column_string_cb)(void *user_data, const char *name);
+      void (*column_bool_cb)(void *user_data, const char *name);
+      void (*column_end_cb)(void *user_data);
 
-  void (*row_begin_cb)(void *user_data);
-  void (*data_uint64_cb)(void *user_data, uint64_t data);
-  void (*data_string_cb)(void *user_data, const char *data);
-  void (*data_bool_cb)(void *user_data, uint8_t data);
-  void (*row_end_cb)(void *user_data);
-} bfbin_callback_t;
-```
+      void (*row_begin_cb)(void *user_data);
+      void (*data_uint64_cb)(void *user_data, uint64_t data);
+      void (*data_string_cb)(void *user_data, const char *data);
+      void (*data_bool_cb)(void *user_data, uint8_t data);
+      void (*row_end_cb)(void *user_data);
+    } bfbin_callback_t;
 
 Finally, the _user\_data_ argument is an arbitrary pointer that will
 be passed to each callback function.  Client programs will typically
@@ -168,9 +164,9 @@ order they are invoked by **bf\_process\_byfl\_file()**:
 
 # See also
 
-bfbin2hdf5(1), bfbin2csv(1), bfbin2sqlite3(1), bf-gcc(1), bf-g++(1),
-bf-gfortran(1), bf-gccgo(1), [the Byfl home
-page](https://github.com/losalamos/Byfl)
+bfbin2hdf5(1), bfbin2csv(1), bfbin2sqlite3(1), bf-clang(1),
+bf-clang++(1), bf-gcc(1), bf-g++(1), bf-gfortran(1), bf-gccgo(1),
+[the Byfl home page](https://github.com/losalamos/Byfl)
 
 # Author
 

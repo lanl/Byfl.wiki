@@ -12,6 +12,8 @@ Compiler wrapper scripts
 
 These all contain pretty much the same information.  Take your pick.
 
+  * [`bf-clang`](https://github.com/losalamos/Byfl/wiki/bf-clang) wraps the Clang C compiler.
+  * [`bf-clang++`](https://github.com/losalamos/Byfl/wiki/bf-clang--) wraps the Clang C++ compiler.
   * [`bf-gcc`](https://github.com/losalamos/Byfl/wiki/bf-gcc) wraps the GNU C compiler.
   * [`bf-g++`](https://github.com/losalamos/Byfl/wiki/bf-g--) wraps the GNU C++ compiler.
   * [`bf-gfortran`](https://github.com/losalamos/Byfl/wiki/bf-gfortran) wraps the GNU Fortran compiler.

@@ -43,10 +43,10 @@ on that named pipe:
 
 # See also
 
-bfbin2csv(1), bfbin2sqlite3(1), bfbin2xmlss(1), bf-gcc(1), bf-g++(1),
-bf-gfortran(1), bf-gccgo(1), [the Byfl home
-page](https://github.com/losalamos/Byfl), [the HDF5 home
-page](http://www.hdfgroup.org/HDF5/)
+bfbin2csv(1), bfbin2sqlite3(1), bfbin2xmlss(1), bf-clang(1),
+bf-clang++(1), bf-gcc(1), bf-g++(1), bf-gfortran(1), bf-gccgo(1),
+[the Byfl home page](https://github.com/losalamos/Byfl), [the HDF5
+home page](http://www.hdfgroup.org/HDF5/)
 
 # Author
 

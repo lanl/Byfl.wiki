@@ -45,9 +45,10 @@ on that named pipe:
 
 # See also
 
-bfbin2csv(1), bfbin2hdf5(1), bfbin2sqlite3(1), bf-gcc(1), bf-g++(1),
-bf-gfortran(1), bf-gccgo(1), [the Byfl home
-page](https://github.com/losalamos/Byfl), [the XML Spreadsheet
+bfbin2csv(1), bfbin2hdf5(1), bfbin2sqlite3(1), bf-clang(1),
+bf-clang++(1), bf-gcc(1), bf-g++(1), bf-gfortran(1), bf-gccgo(1),
+[the Byfl home page](https://github.com/losalamos/Byfl), [the XML
+Spreadsheet
 Reference](http://msdn.microsoft.com/en-us/library/aa140066%28office.10%29.aspx)
 
 # Author
