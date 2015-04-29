@@ -4,24 +4,46 @@ bfbin2sqlite3 - convert Byfl output to a SQLite3 database file
 
 # Synopsis
 
-**bfbin2sqlite3** _input\_file.byfl_ \[_output\_file.db_\]
+**bfbin2sqlite3**
+\[**--output**=_filename.db_\]
+\[**--live-data**\]
+_filename.byfl_
+
+**bfbin2sqlite3**
+**--help**
 
 # Description
 
 By default, applications instrumented with Byfl write measurement data
 to a binary `.byfl` file.  **bfbin2sqlite3** converts such files to
 SQLite3 database files.  These can be loaded directly into the
-**sqlite3** command-line database tool or converted into other
-spreadsheet formats.
+**sqlite3** command-line database tool or converted into other database
+formats.
 
 # Options
 
-**bfbin2sqlite3** has no command-line options.  The program accepts the
-name of a `.byfl` file to read and a SQLite3 database file to create.
-If not specified, the name of the database file will be the same as
-that of the input file but with `.byfl` replaced with `.db`.  (If the
-file name does not end in `.byfl` then `.db` will be appended to the
-file name.)
+**bfbin2sqlite3** accepts the following command-line options:
+
+- **-h**, **--help**
+
+    Output a brief usage message.
+
+- **-o** _filename.db_, **--output**=_filename.db_
+
+    Specify the name of the output file.  If this option is not specified,
+    the name of the database file will be the same as that of the input
+    file but with `.byfl` replaced with `.db`.  (If the file name does
+    not end in `.byfl` then `.db` will be appended to the file name.)
+
+- **-l**, **--live-data**
+
+    Indicate that the input file is being generated concurrently with
+    **bfbin2sqlite3**'s execution.  When **--live-data** is specified, a
+    premature end of file causes **bfbin2sqlite3** to wait for more data to
+    arrive instead of immediately producing an error message and aborting.
+
+In addition, the name of a binary `.byfl` input file must be provided
+on the command line.
 
 # Examples
 

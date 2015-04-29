@@ -13,6 +13,7 @@ bfbin2csv - convert Byfl output to a comma-separated value file
 \[**--no-column-names**\]
 \[**--no-data**\]
 \[**--flat-output**\]
+\[**--live-data**\]
 _filename.byfl_
 
 **bfbin2csv**
@@ -73,6 +74,16 @@ spreadsheet program such as LibreOffice Calc or Microsoft Excel.
     form "_table\_name_,_row\_number_,_column\_name_,_value_", where the
     first three of those columns together uniquely identify a single
     measurement.
+
+- **-l**, **--live-data**
+
+    Indicate that the input file is being generated concurrently with
+    **bfbin2csv**'s execution.  When **--live-data** is specified, a
+    premature end of file causes **bfbin2csv** to wait for more data to
+    arrive instead of immediately producing an error message and aborting.
+
+In addition, the name of a binary `.byfl` input file must be provided
+on the command line.
 
 # Examples
 

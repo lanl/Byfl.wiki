@@ -8,7 +8,8 @@ bf\_process\_byfl\_file - parse a Byfl binary output file
 
     void bf_process_byfl_file (const char *byfl_filename,
                                bfbin_callback_t *callback_list,
-                               void *user_data);
+                               void *user_data,
+                               int live_input);
 
 Link with _-lbfbin_.
 
@@ -76,9 +77,16 @@ _bfbin\_callback\_t_, which is declared as follows:
       void (*row_end_cb)(void *user_data);
     } bfbin_callback_t;
 
-Finally, the _user\_data_ argument is an arbitrary pointer that will
+The _user\_data_ argument is an arbitrary pointer that will
 be passed to each callback function.  Client programs will typically
 point _user\_data_ to a structure of local state information.
+
+Finally, _live\_data_ is a Boolean that indicates what
+**bf\_process\_byfl\_file()** should do upon encountering a premature end
+of file.  If _live\_data_ is 0, **bf\_process\_byfl\_file()** invokes the
+_error\_cb_ callback and aborts processing the `.byfl` file.  If
+_live\_data_ is 1, **bf\_process\_byfl\_file()** waits until more data are
+written to the `.byfl` file then continues processing the file.
 
 ## Callbacks
 
@@ -164,9 +172,9 @@ order they are invoked by **bf\_process\_byfl\_file()**:
 
 # See also
 
-bfbin2hdf5(1), bfbin2csv(1), bfbin2sqlite3(1), bf-clang(1),
-bf-clang++(1), bf-gcc(1), bf-g++(1), bf-gfortran(1), bf-gccgo(1),
-[the Byfl home page](https://github.com/losalamos/Byfl)
+bfbin2hdf5(1), bfbin2csv(1), bfbin2sqlite3(1), bfbin2xmlss(1),
+bf-clang(1), bf-clang++(1), bf-gcc(1), bf-g++(1), bf-gfortran(1),
+bf-gccgo(1), [the Byfl home page](https://github.com/losalamos/Byfl)
 
 # Author
 
