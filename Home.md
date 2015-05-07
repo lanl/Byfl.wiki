@@ -22,7 +22,7 @@ These all contain pretty much the same information.  Take your pick.
   * [`bf-gfortran`](bf-gfortran) wraps the GNU Fortran compiler.
   * [`bf-gccgo`](bf-gccgo) wraps the GNU Go compiler.
 
-`bf-gcc`, `bf-g++`, `bf-gfortran`, and `bf-gccgo` all require the [DragonEgg](http://dragonegg.llvm.org/) plugin for GCC.  At the time of this writing (April 2015), DragonEgg appears to be a dead project; it doesn't work with newer GCC versions or newer LLVM versions.  Byfl doesn't install DragonEgg-based scripts unless it finds the DragonEgg plugin at configuration time so many of the scripts listed above will be absent from systems with newer GCC and LLVM installations.
+`bf-gcc`, `bf-g++`, `bf-gfortran`, and `bf-gccgo` all require the [DragonEgg](http://dragonegg.llvm.org/) plugin for GCC.  At the time of this writing (May 2015), DragonEgg appears to be a dead project; it doesn't work with newer GCC versions or newer LLVM versions.  Byfl doesn't install DragonEgg-based scripts unless it finds the DragonEgg plugin at configuration time so many of the scripts listed above will be absent from systems with newer GCC and LLVM installations.
 
 Output postprocessors
 ---------------------
@@ -49,4 +49,4 @@ For now, this is the best paper to cite in research publications that refer to B
 
   * Scott Pakin and Patrick McCormick, "Hardware-independent application characterization". _2013 IEEE International Symposium on Workload Characterization (IISWC)_, Portland, Oregon, USA, 22-24 Sept. 2013, pp. 111–112. ISBN: 978-1-4799-0553-9, DOI: [10.1109/IISWC.2013.6704676](http://dx.doi.org/10.1109/IISWC.2013.6704676).
 
-More Byfl-related publications can be found on the [Byfl Publications](publications) page.
+More Byfl-related publications can be found on the [Byfl publications](publications) page.
