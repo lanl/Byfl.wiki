@@ -1,7 +1,7 @@
 Example: NuT
 ============
 
-[NuT](https://github.com/losalamos/NuT) is a Monte Carlo code for neutrino transport.  In this example, we ran the sequential version of the code.  We compiled with most of Byfl's options enabled, which introduced a slowdown of 249x (from 20 seconds of execution time to 4985 seconds).  The following is a transcript of program execution, showing both NuT output and Byfl output:
+[NuT](https://github.com/losalamos/NuT) is a Monte Carlo code for neutrino transport.  In this example, we ran the sequential version of the code.  We compiled with most of Byfl's options enabled, which introduced a slowdown of 249x (from 20 seconds of execution time to 4985 seconds).  The following is a transcript of program execution, showing the NuT output followed by the Byfl output:
 
     $ ./export/opt-3-export_x86_scalar/bin/bh-3 -n 3000000 -i test/data/p.7
     BYFL_INFO: Byfl command line: -bf-unique-bytes -bf-vectors -bf-every-bb -bf-merge-bb=1000000 -bf-mem-footprint -bf-types -bf-inst-mix -bf-inst-deps -bf-by-func -bf-data-structs
@@ -589,4 +589,19 @@ Byfl writes only a subset of information to the standard output device.  More de
 
     $ bfbin2xmlss ./export/opt-3-export_x86_scalar/bin/bh-3.byfl NuT-n3000000-p7.xml
 
-The result, for convenience loaded into Excel and re-saved as an [Office Open XML Workbook](http://en.wikipedia.org/wiki/Office_Open_XML), can be downloaded as [`NuT-n3000000-p7.xlsx`](NuT-n3000000-p7.xlsx).
+The result, for convenience loaded into Excel and re-saved in `.xlsx` (i.e., [Office Open XML Workbook](http://en.wikipedia.org/wiki/Office_Open_XML)) format, can be downloaded as [`NuT-n3000000-p7.xlsx`](NuT-n3000000-p7.xlsx).  The spreadsheet includes the following tabs:
+
+* Basic blocks
+* Basic-block accesses
+* Functions
+* Called functions
+* Vector operations
+* Data-structure accesses
+* Program
+* Memory accesses by data type
+* Instruction mix
+* Instruction dependencies
+* Memory locality
+* Environment variables
+* Command line
+* Byfl options
