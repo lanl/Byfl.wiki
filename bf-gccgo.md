@@ -10,6 +10,7 @@ bf-gccgo
 \[**-bf-data-structs**\]
 \[**-bf-types**\]
 \[**-bf-inst-mix**\]
+\[**-bf-inst-deps**\]
 \[**-bf-vectors**\]
 \[**-bf-unique-bytes**\]
 \[**-bf-mem-footprint**\]
@@ -62,6 +63,10 @@ finally using Clang to generate a native executable.
 - **-bf-inst-mix**
 
     Tally the number of times each instruction type was executed.
+
+- **-bf-inst-deps**
+
+    Tally what instructions feed into what other instructions.
 
 - **-bf-vectors**
 
@@ -217,6 +222,13 @@ integer values.
 See the [LLVM Language Reference
 Manual](http://llvm.org/docs/LangRef.html) for descriptions of the
 instructions that are tallied by **-bf-inst-mix**.
+
+**-bf-inst-deps** tallies each instruction with the instructions that
+produced its first two operands.  (Ellipses are used to indicate that
+the instruction takes more than two operands.)  For example,
+`Xor(Add, Mul)` represents an exclusive OR with one operand being the
+result of a previous integer addition and one being the result of a
+previous integer multiplication (i.e., `A = (B + C) XOR (D * E)`).
 
 Use of **-bf-unique-bytes** consumes one bit of memory per unique
 address referenced by the program.
