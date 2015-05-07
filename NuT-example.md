@@ -1,5 +1,5 @@
-Example: NuT
-============
+Instrumentation Example: NuT
+============================
 
 [NuT](https://github.com/losalamos/NuT) is a Monte Carlo code for neutrino transport.  In this example, we ran the sequential version of the code.  We compiled with most of Byfl's options enabled, which introduced a slowdown of 249x (from 20 seconds of execution time to 4985 seconds).  The following is a transcript of program execution, showing the NuT output followed by the Byfl output:
 
