@@ -589,7 +589,11 @@ Byfl writes only a subset of information to the standard output device.  More de
 
     $ bfbin2xmlss ./export/opt-3-export_x86_scalar/bin/bh-3.byfl NuT-n3000000-p7.xml
 
-The result, for convenience loaded into Excel and re-saved in `.xlsx` format, can be downloaded as [`NuT-n3000000-p7.xlsx`](NuT-n3000000-p7.xlsx).  The spreadsheet includes the following tabs, which showcase the richness of Byfl instrumentation:
+We loaded the resulting file into Excel, re-saved in `.xlsx` format, and uploaded it to Google Docs for convenient viewing online:
+
+* [NuT-n3000000-p7](https://docs.google.com/spreadsheets/d/1Z_RtTJGDiADKlaqdPUQdTvv6RGa2uiJovAS50OmyAko/edit?usp=sharing)
+
+The spreadsheet includes the following tabs, which showcase the richness of Byfl instrumentation:
 
 * Basic blocks
 * Basic-block accesses
