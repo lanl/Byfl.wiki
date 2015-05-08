@@ -28,10 +28,10 @@ Contributors
 
 * ![Christoph Junghans](https://avatars.githubusercontent.com/junghans?s=32) Christoph Junghans (LANL)
 
-  [Travis CI](https://travis-ci.org/losalamos/Byfl) integration.  Gentoo packaging.  Git consulting.<br />
+  [Travis CI](https://travis-ci.org/losalamos/Byfl) integration.  [Gentoo packaging](https://packages.gentoo.org/package/sys-devel/byfl).  Git consulting.<br />
   See [_Git commit log_](https://github.com/losalamos/Byfl/commits?author=junghans).
 
 * Chris Daley (NERSC)
 
-  Multiple bug reports<br />
+  Multiple detailed bug reports<br />
   See [_Git issue log_](https://github.com/losalamos/Byfl/issues?utf8=%E2%9C%93&q=author%3Acdaley).
