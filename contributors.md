@@ -1,32 +1,37 @@
 Contributors
 ============
 
-* Scott Pakin, [_pakin@lanl.gov_](mailto:pakin@lanl.gov)
+* ![Scott Pakin](https://avatars.githubusercontent.com/spakin?s=32) Scott Pakin (LANL)
 
-  Project creator and lead.  Core development.
-  [Git commit log](https://github.com/losalamos/Byfl/commits?author=spakin)
+  Project creator and lead.  Core development.<br />
+  See [_Git commit log_](https://github.com/losalamos/Byfl/commits?author=spakin).
 
-* Pat McCormick, [_pat@lanl.gov_](mailto:pat@lanl.gov)
+* ![Pat McCormick](https://avatars.githubusercontent.com/pmccormick?s=32) Pat McCormick (LANL)
 
-  Program management.  Idea for and initial implementation of the instruction-mix histogram and the per-data-type load/store tallies.
-  [Git commit log](https://github.com/losalamos/Byfl/commits?author=pmccormick)
+  Program management.  Idea for and initial implementation of the instruction-mix histogram and the per-data-type load/store tallies.<br />
+  See [_Git commit log_](https://github.com/losalamos/Byfl/commits?author=pmccormick).
 
-* Rob Aulwes [_rta@lanl.gov_](mailto:rta@lanl.gov)
+* Rob Aulwes (LANL)
 
-  Compile-time hashing of function names to integers.
-  [Git commit log](https://github.com/losalamos/Byfl/commits?author=aulwes)
+  Compile-time hashing of function names to integers.<br />
+  See [_Git commit log_](https://github.com/losalamos/Byfl/commits?author=aulwes).
 
-* Eric Anger, [_eanger@gmail.com_](mailto:eanger@gmail.com)
+* Eric Anger (Georgia Tech)
 
-  Cache model with postprocessing-time parameterization.
-  [Git commit log](https://github.com/losalamos/Byfl/commits?author=eanger).
+  Cache model with postprocessing-time parameterization.<br />
+  See [_Git commit log_](https://github.com/losalamos/Byfl/commits?author=eanger).
 
-* Christine Sweeney, [_cahrens@lanl.gov_](mailto:cahrens@lanl.gov)
+* ![Christine Sweene](https://avatars.githubusercontent.com/cmahrens?s=32) Christine Sweeney (LANL)
 
-  Initial implementation of binary data output.  Initial implementation of SQL database integration.
-  [Git commit log](https://github.com/losalamos/Byfl/commits?author=cmahrens).
+  Initial implementation of binary data output.  Initial implementation of SQL database integration.<br />
+  See [_Git commit log_](https://github.com/losalamos/Byfl/commits?author=cmahrens).
 
-* Christoph Junghans, [_junghans@lanl.gov_](mailto:junghans@lanl.gov)
+* ![Christoph Junghans](https://avatars.githubusercontent.com/junghans?s=32) Christoph Junghans (LANL)
 
-  [Travis CI](https://travis-ci.org/losalamos/Byfl) integration.  Gentoo packaging.  Git consulting.
-  [Git commit log](https://github.com/losalamos/Byfl/commits?author=junghans).
+  [Travis CI](https://travis-ci.org/losalamos/Byfl) integration.  Gentoo packaging.  Git consulting.<br />
+  See [_Git commit log_](https://github.com/losalamos/Byfl/commits?author=junghans).
+
+* Chris Daley (NERSC)
+
+  Multiple bug reports<br />
+  See [_Git issue log_](https://github.com/losalamos/Byfl/issues?utf8=%E2%9C%93&q=author%3Acdaley).
