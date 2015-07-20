@@ -50,3 +50,14 @@ For now, this is the best paper to cite in research publications that refer to B
   * Scott Pakin and Patrick McCormick, "Hardware-independent application characterization". _2013 IEEE International Symposium on Workload Characterization (IISWC)_, Portland, Oregon, USA, 22-24 Sept. 2013, pp. 111–112. ISBN: 978-1-4799-0553-9, DOI: [10.1109/IISWC.2013.6704676](http://dx.doi.org/10.1109/IISWC.2013.6704676).
 
 More Byfl-related publications can be found on the [Byfl publications](publications) page.
+
+Current build status
+--------------------
+
+Byfl uses [Travis CI](https://travis-ci.org/) for a third-party check that the code builds cleanly.  The following is Byfl's current build status:
+
+Byfl branch | Build status
+----------- | ------------
+[master](https://github.com/losalamos/Byfl) | [![Build status for Byfl master](https://travis-ci.org/losalamos/Byfl.svg?branch=master)](https://travis-ci.org/losalamos/Byfl)
+[llvm-3.6](https://github.com/losalamos/Byfl/tree/llvm-3.6) | [![Build status for Byfl llvm-3.6](https://travis-ci.org/losalamos/Byfl.svg?branch=llvm-3.6)](https://travis-ci.org/losalamos/Byfl)
+[llvm-3.5](https://github.com/losalamos/Byfl/tree/llvm-3.5) | [![Build status for Byfl llvm-3.5](https://travis-ci.org/losalamos/Byfl.svg?branch=llvm-3.5)](https://travis-ci.org/losalamos/Byfl)
