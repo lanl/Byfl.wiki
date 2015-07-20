@@ -8,6 +8,7 @@ Introductory material
 
   * [README file](https://github.com/losalamos/Byfl/blob/master/README.md)
   * [Installation instructions](https://github.com/losalamos/Byfl/blob/master/INSTALL.md)
+  * [Usage instructions](Usage)
   * [Instrumentation example](NuT-example), including [detailed Byfl measurements](https://docs.google.com/spreadsheets/d/1Z_RtTJGDiADKlaqdPUQdTvv6RGa2uiJovAS50OmyAko/edit?usp=sharing)
 
 Compiler wrapper scripts
