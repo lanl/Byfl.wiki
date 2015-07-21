@@ -142,6 +142,6 @@ Scott Pakin, _pakin@lanl.gov_
 
 # See also
 
-awk(1), perl(1), bfbin2hdf5(1), bfbin2sqlite3(1), bfbin2xmlss(1),
-bf-clang(1), bf-clang++(1), bf-gcc(1), bf-g++(1), bf-gfortran(1),
-bf-gccgo(1), [the Byfl home page](https://github.com/losalamos/Byfl/)
+awk(1), perl(1), [bfbin2hdf5](bfbin2hdf5)(1), [bfbin2sqlite3](bfbin2sqlite3)(1), [bfbin2xmlss](bfbin2xmlss)(1),
+[bf-clang](bf-clang)(1), [bf-clang++](bf-clang++)(1), [bf-gcc](bf-gcc)(1), [bf-g++](bf-g++)(1), [bf-gfortran](bf-gfortran)(1),
+[bf-gccgo](bf-gccgo)(1), [the Byfl home page](https://github.com/losalamos/Byfl/)

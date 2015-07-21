@@ -62,7 +62,7 @@ from program source code.
 
 **bf-inst** passes any additional options, such as **-bf-by-func**, to
 LLVM's **opt** program.  The other Byfl wrapper-script man pages (e.g.,
-bf-clang(1)) document all of the Byfl-specific options.
+[bf-clang](bf-clang)(1)) document all of the Byfl-specific options.
 
 The command line ends with a list of bitcode files.  These may be in
 binary (`.bc`) or ASCII (`.ll`) format and can even be renamed
@@ -100,5 +100,5 @@ Scott Pakin, _pakin@lanl.gov_
 
 # See also
 
-ar(1), bf-clang(1), clang(1), opt(1),
+ar(1), [bf-clang](bf-clang)(1), clang(1), opt(1),
 [the Byfl README file](https://github.com/losalamos/Byfl/blob/master/README.md)
