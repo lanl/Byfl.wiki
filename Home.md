@@ -25,6 +25,12 @@ These all contain pretty much the same information.  Take your pick.
 
 `bf-gcc`, `bf-g++`, `bf-gfortran`, and `bf-gccgo` all require the [DragonEgg](http://dragonegg.llvm.org/) plugin for GCC.  At the time of this writing (May 2015), DragonEgg appears to be a dead project; it doesn't work with newer GCC versions or newer LLVM versions.  Byfl doesn't install DragonEgg-based scripts unless it finds the DragonEgg plugin at configuration time so many of the scripts listed above will be absent from systems with newer GCC and LLVM installations.
 
+In addition to the above, Byfl also provides more manual control of instrumentation via the following script:
+
+  * [`bf-inst`](bf-inst) instruments LLVM bitcode produced by any compiler.
+
+The idea is that you generate LLVM bitcode (e.g., the `-emit-llvm` option in Clang), pass it to `bf-inst`, and `bf-inst` instruments the code using Byfl, and writes a new LLVM bitcode file.
+
 Output postprocessors
 ---------------------
 
