@@ -135,16 +135,20 @@ In addition, **bf-gcc** accepts all of the common **gcc** options.
 
 The simplest usage of **bf-gcc** is to compile just like with **gcc**:
 
-    bf-gcc -O2 -g -o myprog myprog.c
+```bash
+bf-gcc -O2 -g -o myprog myprog.c
+```
 
 The resulting `myprog` executable will output a basic set of
 performance information at the end of the run.
 
-More performance information can be requested -- at the cost of slower
+More performance information can be requested&mdash;at the cost of slower
 execution and a larger memory footprint:
 
-    bf-gcc -bf-by-func -bf-types -bf-inst-mix -bf-vectors \
-      -bf-mem-footprint -O2 -g -o myprog myprog.c
+```bash
+bf-gcc -bf-by-func -bf-types -bf-inst-mix -bf-vectors \
+  -bf-mem-footprint -O2 -g -o myprog myprog.c
+```
 
 # Environment
 
@@ -187,7 +191,9 @@ Although the characters `|`, `&`, `;`, `<`, `>`, `(`,
 `BF_PREFIX` does support backquoted-command evaluation, and the child
 command can contain those characters, as in
 
-    BF_PREFIX='`if true; then (echo YES; echo MAYBE); else echo NO; fi`'
+```bash
+BF_PREFIX='`if true; then (echo YES; echo MAYBE); else echo NO; fi`'
+```
 
 (which prefixes each line with `YES MAYBE`).
 
@@ -266,8 +272,8 @@ option can be one of the following:
 
 - `dragonegg`
 
-    Disable DragonEgg entirely -- and hence all **bf-gcc** functionality --
-    and transfer control to the underlying **gcc** compiler.
+    Disable DragonEgg entirely&mdash;and hence all **bf-gcc** functionality&mdash;and
+    transfer control to the underlying **gcc** compiler.
 
 That is, if **bf-gcc** fails to compile or link an application, try
 disabling first `byfl`, then `bitcode`, and finally `dragonegg` to

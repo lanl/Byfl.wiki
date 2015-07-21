@@ -121,16 +121,20 @@ In addition, **bf-clang++** accepts all of the common **clang++** options.
 
 The simplest usage of **bf-clang++** is to compile just like with **clang++**:
 
-    bf-clang++ -O2 -g -o myprog myprog.cpp
+```bash
+bf-clang++ -O2 -g -o myprog myprog.cpp
+```
 
 The resulting `myprog` executable will output a basic set of
 performance information at the end of the run.
 
-More performance information can be requested -- at the cost of slower
+More performance information can be requested&mdash;at the cost of slower
 execution and a larger memory footprint:
 
-    bf-clang++ -bf-by-func -bf-types -bf-inst-mix -bf-vectors \
-      -bf-mem-footprint -O2 -g -o myprog myprog.cpp
+```bash
+bf-clang++ -bf-by-func -bf-types -bf-inst-mix -bf-vectors \
+  -bf-mem-footprint -O2 -g -o myprog myprog.cpp
+```
 
 # Environment
 
@@ -173,7 +177,9 @@ Although the characters `|`, `&`, `;`, `<`, `>`, `(`,
 `BF_PREFIX` does support backquoted-command evaluation, and the child
 command can contain those characters, as in
 
-    BF_PREFIX='`if true; then (echo YES; echo MAYBE); else echo NO; fi`'
+```bash
+BF_PREFIX='`if true; then (echo YES; echo MAYBE); else echo NO; fi`'
+```
 
 (which prefixes each line with `YES MAYBE`).
 
