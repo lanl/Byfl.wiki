@@ -38,3 +38,8 @@ In case the wrapper scripts cause problems for your build system, consider the f
 1. Pass the `-bf-verbose` flag to make the wrapper script additionally output the underlying shell commands that it executes.
 
 2. Set the `BF_DISABLE` environment variable to `byfl` to make the wrapper script merely invoke the underlying compiler without any Byfl instrumentation.  This can be used to ensure that the build system works with a wrapper script for a compiler.
+
+Advanced usage
+--------------
+
+Byfl exposes a small number of API functions that applications can use explicitly to control Byfl's run-time behavior.  See the [Byfl API documentation](API) for more information.
