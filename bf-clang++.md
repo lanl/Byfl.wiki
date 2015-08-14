@@ -16,6 +16,7 @@ bf-clang++
 \[**-bf-mem-footprint**\]
 \[**-bf-every-bb**\]
 \[**-bf-merge-bb**=_count_\]
+\[**-bf-reuse-dist**\]
 \[**-bf-include**=_function_\[,_function_\]...\]
 \[**-bf-exclude**=_function_\[,_function_\]...\]
 \[**-bf-thread-safe**\]
@@ -84,6 +85,10 @@ processor architectures.
 
     Aggregate basic blocks into groups of _count_ to reduce the output
     volume.
+
+- **-bf-reuse-dist**
+
+    Track data reuse distance.
 
 - **-bf-include**=_function_\[,_function_\]...
 
