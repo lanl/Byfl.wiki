@@ -16,7 +16,7 @@ bf-clang++
 \[**-bf-mem-footprint**\]
 \[**-bf-every-bb**\]
 \[**-bf-merge-bb**=_count_\]
-\[**-bf-reuse-dist**\]
+\[**-bf-reuse-dist**\[=loads|stores\]
 \[**-bf-include**=_function_\[,_function_\]...\]
 \[**-bf-exclude**=_function_\[,_function_\]...\]
 \[**-bf-thread-safe**\]
@@ -86,9 +86,12 @@ processor architectures.
     Aggregate basic blocks into groups of _count_ to reduce the output
     volume.
 
-- **-bf-reuse-dist**
+- **-bf-reuse-dist**\[=loads|stores\]
 
-    Track data reuse distance.
+    Track data reuse distance.  With an argument of `loads`, only loads
+    are tracked.  With an argument of `stores`, only stores are tracked.
+    With no argument&mdash;or with an argument of `loads,stores`)&mdash;both
+    loads and stores are tracked.
 
 - **-bf-include**=_function_\[,_function_\]...
 
