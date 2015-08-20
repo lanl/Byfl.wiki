@@ -14,6 +14,7 @@ bf-gccgo
 \[**-bf-vectors**\]
 \[**-bf-unique-bytes**\]
 \[**-bf-mem-footprint**\]
+\[**-bf-strides**\]
 \[**-bf-every-bb**\]
 \[**-bf-merge-bb**=_count_\]
 \[**-bf-reuse-dist**\[=loads|stores\]
@@ -82,6 +83,10 @@ finally using Clang to generate a native executable.
 
     Report the memory capacity requires to hold various percentages of the
     dynamic memory accesses.
+
+- **-bf-strides**
+
+    Bin the stride sizes observes by each load and store.
 
 - **-bf-every-bb**
 
