@@ -18,7 +18,7 @@ Usage examples
     * [Spreadsheet of Byfl measurement output](https://docs.google.com/spreadsheets/d/1Z_RtTJGDiADKlaqdPUQdTvv6RGa2uiJovAS50OmyAko/edit?usp=sharing)
     * [NuT source code](https://github.com/losalamos/NuT)
   * SNAP: SN (discrete ordinates) application proxy
-    * [Description of SNAP instrumentation](SNAP-example)
+    * [Description of Byfl instrumentation](SNAP-example)
     * [Spreadsheet of Byfl measurement output](https://docs.google.com/spreadsheets/d/1YYv2ZznFTjz7qr1VX46vU6yypkBMPrKC5LtmOBhOloQ/edit?usp=sharing)
     * [SNAP source code](https://github.com/losalamos/SNAP)
 
