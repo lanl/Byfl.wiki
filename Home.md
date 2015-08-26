@@ -13,14 +13,14 @@ Introductory material
 Usage examples
 --------------
 
-  * NuT: Monte Carlo neutrino-transport code
+  * **NuT**: Monte Carlo neutrino-transport code
     * [Description of Byfl instrumentation](NuT-example)
     * [Spreadsheet of Byfl measurement output](https://docs.google.com/spreadsheets/d/1Z_RtTJGDiADKlaqdPUQdTvv6RGa2uiJovAS50OmyAko/edit?usp=sharing)
-    * [NuT source code](https://github.com/losalamos/NuT)
-  * SNAP: SN (discrete ordinates) application proxy
+    * [Source code](https://github.com/losalamos/NuT)
+  * **SNAP**: SN (discrete ordinates) application proxy
     * [Description of Byfl instrumentation](SNAP-example)
     * [Spreadsheet of Byfl measurement output](https://docs.google.com/spreadsheets/d/1YYv2ZznFTjz7qr1VX46vU6yypkBMPrKC5LtmOBhOloQ/edit?usp=sharing)
-    * [SNAP source code](https://github.com/losalamos/SNAP)
+    * [Source code](https://github.com/losalamos/SNAP)
 
 Compiler wrapper scripts
 ------------------------
