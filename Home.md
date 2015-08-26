@@ -9,7 +9,18 @@ Introductory material
   * [README file](https://github.com/losalamos/Byfl/blob/master/README.md)
   * [Installation instructions](https://github.com/losalamos/Byfl/blob/master/INSTALL.md)
   * [Usage instructions](Usage)
-  * [Instrumentation example](NuT-example), including [detailed Byfl measurements](https://docs.google.com/spreadsheets/d/1Z_RtTJGDiADKlaqdPUQdTvv6RGa2uiJovAS50OmyAko/edit?usp=sharing)
+
+Usage examples
+--------------
+
+  * NuT: Monte Carlo neutrino-transport code
+    * [Description of Byfl instrumentation](NuT-example)
+    * [Spreadsheet of Byfl measurement output](https://docs.google.com/spreadsheets/d/1Z_RtTJGDiADKlaqdPUQdTvv6RGa2uiJovAS50OmyAko/edit?usp=sharing)
+    * [NuT source code](https://github.com/losalamos/NuT)
+  * SNAP: SN (discrete ordinates) application proxy
+    * [Description of SNAP instrumentation](SNAP-example)
+    * [Spreadsheet of Byfl measurement output](https://docs.google.com/spreadsheets/d/1YYv2ZznFTjz7qr1VX46vU6yypkBMPrKC5LtmOBhOloQ/edit?usp=sharing)
+    * [SNAP source code](https://github.com/losalamos/SNAP)
 
 Compiler wrapper scripts
 ------------------------
