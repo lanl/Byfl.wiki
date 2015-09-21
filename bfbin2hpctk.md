@@ -16,8 +16,8 @@ viewed with the **hpcviewer** GUI.
 
 **bfbin2hpctk** considers only the `Functions` table in the `.byfl`
 file.  Consequently, applications should be instrumented with
-**-bf-by-func** or, preferably, **-bf-call-stack**.  (The latter enables
-**hpcviewer** to present measurements hierarchically.)
+**-bf-by-func** and, preferably, also **-bf-call-stack**.  (The latter
+enables **hpcviewer** to present measurements hierarchically.)
 
 # Options
 
@@ -37,10 +37,11 @@ end of the directory name to make it unique.
 # See also
 
 [hpcviewer](http://hpctoolkit.org/man/hpcviewer.html)(1),
-[bfbin2csv](bfbin2csv)(1), [bfbin2hdf5](bfbin2hdf5)(1), [bfbin2sqlite3](bfbin2sqlite3)(1), [bfbin2xmlss](bfbin2xmlss)(1),
-[bf-clang](bf-clang)(1), [bf-clang++](bf-clang++)(1), [bf-gcc](bf-gcc)(1), [bf-g++](bf-g++)(1), [bf-gfortran](bf-gfortran)(1),
-[bf-gccgo](bf-gccgo)(1), [the Byfl home page](https://github.com/losalamos/Byfl),
-[the HPCToolkit home page](http://hpctoolkit.org/)
+[bfbin2cgrind](bfbin2cgrind)(1), [bfbin2csv](bfbin2csv)(1), [bfbin2hdf5](bfbin2hdf5)(1), [bfbin2sqlite3](bfbin2sqlite3)(1),
+[bfbin2xmlss](bfbin2xmlss)(1), [bf-clang](bf-clang)(1), [bf-clang++](bf-clang++)(1), [bf-gcc](bf-gcc)(1), [bf-g++](bf-g++)(1),
+[bf-gfortran](bf-gfortran)(1), [bf-gccgo](bf-gccgo)(1), [the Byfl home
+page](https://github.com/losalamos/Byfl), [the HPCToolkit home
+page](http://hpctoolkit.org/)
 
 # Author
 
