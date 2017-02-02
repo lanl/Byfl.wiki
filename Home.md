@@ -6,8 +6,8 @@ Byfl documentation
 Introductory material
 ---------------------
 
-  * [README file](https://github.com/losalamos/Byfl/blob/master/README.md)
-  * [Installation instructions](https://github.com/losalamos/Byfl/blob/master/INSTALL.md)
+  * [README file](https://github.com/lanl/Byfl/blob/master/README.md)
+  * [Installation instructions](https://github.com/lanl/Byfl/blob/master/INSTALL.md)
   * [Usage instructions](Usage)
 
 Usage examples
@@ -16,11 +16,11 @@ Usage examples
   * **NuT**: Monte Carlo neutrino-transport code
     * [Description of Byfl instrumentation](NuT-example)
     * [Spreadsheet of Byfl measurement output](https://docs.google.com/spreadsheets/d/1Z_RtTJGDiADKlaqdPUQdTvv6RGa2uiJovAS50OmyAko/edit?usp=sharing)
-    * [Source code](https://github.com/losalamos/NuT)
+    * [Source code](https://github.com/lanl/NuT)
   * **SNAP**: SN (discrete ordinates) application proxy
     * [Description of Byfl instrumentation](SNAP-example)
     * [Spreadsheet of Byfl measurement output](https://docs.google.com/spreadsheets/d/1YYv2ZznFTjz7qr1VX46vU6yypkBMPrKC5LtmOBhOloQ/edit?usp=sharing)
-    * [Source code](https://github.com/losalamos/SNAP)
+    * [Source code](https://github.com/lanl/SNAP)
 
 Compiler wrapper scripts
 ------------------------
@@ -60,7 +60,7 @@ All of the above are implemented using a callback-based API that Byfl provides. 
 
 [SWIG](http://www.swig.org/) wrappers are installed if SWIG is available.  These let you write `.byfl` postprocessors in a variety of scripting languages.  The SWIG version of the Byfl API is not based on callbacks because SWIG doesn't currently support callback functions.  The following example shows how to process a `.byfl` file from Python:
 
-  * `bfbin2py` [installation instructions](bfbin2py) and [Python script](https://github.com/losalamos/Byfl/blob/master/tools/postproc/bfbin2py.in)
+  * `bfbin2py` [installation instructions](bfbin2py) and [Python script](https://github.com/lanl/Byfl/blob/master/tools/postproc/bfbin2py.in)
 
 Publications
 ------------
@@ -78,9 +78,9 @@ Byfl uses [Travis CI](https://travis-ci.org/) for a third-party check that the c
 
 Byfl branch | Build status
 ----------- | ------------
-[master](https://github.com/losalamos/Byfl) | [![Build status for Byfl master](https://travis-ci.org/losalamos/Byfl.svg?branch=master)](https://travis-ci.org/losalamos/Byfl)
-[llvm-3.9](https://github.com/losalamos/Byfl/tree/llvm-3.9) | [![Build status for Byfl llvm-3.9](https://travis-ci.org/losalamos/Byfl.svg?branch=llvm-3.9)](https://travis-ci.org/losalamos/Byfl)
-[llvm-3.8](https://github.com/losalamos/Byfl/tree/llvm-3.8) | [![Build status for Byfl llvm-3.8](https://travis-ci.org/losalamos/Byfl.svg?branch=llvm-3.8)](https://travis-ci.org/losalamos/Byfl)
-[llvm-3.7](https://github.com/losalamos/Byfl/tree/llvm-3.7) | [![Build status for Byfl llvm-3.7](https://travis-ci.org/losalamos/Byfl.svg?branch=llvm-3.7)](https://travis-ci.org/losalamos/Byfl)
-[llvm-3.6](https://github.com/losalamos/Byfl/tree/llvm-3.6) | [![Build status for Byfl llvm-3.6](https://travis-ci.org/losalamos/Byfl.svg?branch=llvm-3.6)](https://travis-ci.org/losalamos/Byfl)
-[llvm-3.5](https://github.com/losalamos/Byfl/tree/llvm-3.5) | [![Build status for Byfl llvm-3.5](https://travis-ci.org/losalamos/Byfl.svg?branch=llvm-3.5)](https://travis-ci.org/losalamos/Byfl)
+[master](https://github.com/lanl/Byfl) | [![Build status for Byfl master](https://travis-ci.org/losalamos/Byfl.svg?branch=master)](https://travis-ci.org/losalamos/Byfl)
+[llvm-3.9](https://github.com/lanl/Byfl/tree/llvm-3.9) | [![Build status for Byfl llvm-3.9](https://travis-ci.org/losalamos/Byfl.svg?branch=llvm-3.9)](https://travis-ci.org/losalamos/Byfl)
+[llvm-3.8](https://github.com/lanl/Byfl/tree/llvm-3.8) | [![Build status for Byfl llvm-3.8](https://travis-ci.org/losalamos/Byfl.svg?branch=llvm-3.8)](https://travis-ci.org/losalamos/Byfl)
+[llvm-3.7](https://github.com/lanl/Byfl/tree/llvm-3.7) | [![Build status for Byfl llvm-3.7](https://travis-ci.org/losalamos/Byfl.svg?branch=llvm-3.7)](https://travis-ci.org/losalamos/Byfl)
+[llvm-3.6](https://github.com/lanl/Byfl/tree/llvm-3.6) | [![Build status for Byfl llvm-3.6](https://travis-ci.org/losalamos/Byfl.svg?branch=llvm-3.6)](https://travis-ci.org/losalamos/Byfl)
+[llvm-3.5](https://github.com/lanl/Byfl/tree/llvm-3.5) | [![Build status for Byfl llvm-3.5](https://travis-ci.org/losalamos/Byfl.svg?branch=llvm-3.5)](https://travis-ci.org/losalamos/Byfl)

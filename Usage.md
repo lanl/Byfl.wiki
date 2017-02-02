@@ -19,7 +19,7 @@ Code instrumentation
 
 Instrumenting an application is a simple matter of replacing the regular compiler with a wrapper script.  For example, in place of running `clang` as the C compiler, you would run [`bf-clang`](bf-clang).
 
-Byfl instrumentation slows down code execution and increases the application's memory footprint.  Hence, Byfl provides compile-time control over the set of code features to instrument.  As a point example, the following are some timings from a small run of [SNAP](https://github.com/losalamos/SNAP):
+Byfl instrumentation slows down code execution and increases the application's memory footprint.  Hence, Byfl provides compile-time control over the set of code features to instrument.  As a point example, the following are some timings from a small run of [SNAP](https://github.com/lanl/SNAP):
 
 Instrumentation | Execution time | Factor slowdown
 --------------- | -------------- | ---------------:

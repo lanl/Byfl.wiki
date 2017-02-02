@@ -1,7 +1,7 @@
 Instrumentation example: SNAP
 =============================
 
-[SNAP](https://github.com/losalamos/SNAP) is a proxy application that models the performance of a modern, discrete ordinates, neutral particle transport application.  In this example, we ran code with a single MPI rank and a single OpenMP thread.  SNAP was compiled with most of Byfl's options enabled, which introduced a slowdown of 975x (from 19 seconds to 18509 seconds of execution time).
+[SNAP](https://github.com/lanl/SNAP) is a proxy application that models the performance of a modern, discrete ordinates, neutral particle transport application.  In this example, we ran code with a single MPI rank and a single OpenMP thread.  SNAP was compiled with most of Byfl's options enabled, which introduced a slowdown of 975x (from 19 seconds to 18509 seconds of execution time).
 
 The [complete results of instrumenting SNAP with Byfl](https://docs.google.com/spreadsheets/d/1YYv2ZznFTjz7qr1VX46vU6yypkBMPrKC5LtmOBhOloQ/edit?usp=sharing) are available online (and can be downloaded easily).  The following is a transcript of program execution, showing the SNAP output followed by the subset of Byfl output that gets produced in textual format:
 

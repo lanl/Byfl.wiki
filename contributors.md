@@ -4,34 +4,34 @@ Contributors
 * ![Scott Pakin](https://avatars.githubusercontent.com/spakin?s=32) Scott Pakin (LANL)
 
   Project creator and lead.  Core development.<br />
-  See [_Git commit log_](https://github.com/losalamos/Byfl/commits?author=spakin).
+  See [_Git commit log_](https://github.com/lanl/Byfl/commits?author=spakin).
 
 * ![Pat McCormick](https://avatars.githubusercontent.com/pmccormick?s=32) Pat McCormick (LANL)
 
   Program management.  Idea for and initial implementation of the instruction-mix histogram and the per-data-type load/store tallies.<br />
-  See [_Git commit log_](https://github.com/losalamos/Byfl/commits?author=pmccormick).
+  See [_Git commit log_](https://github.com/lanl/Byfl/commits?author=pmccormick).
 
 * Rob Aulwes (LANL)
 
   Compile-time hashing of function names to integers.<br />
-  See [_Git commit log_](https://github.com/losalamos/Byfl/commits?author=aulwes).
+  See [_Git commit log_](https://github.com/lanl/Byfl/commits?author=aulwes).
 
 * Eric Anger (Georgia Tech)
 
   Cache model with postprocessing-time parameterization.<br />
-  See [_Git commit log_](https://github.com/losalamos/Byfl/commits?author=eanger).
+  See [_Git commit log_](https://github.com/lanl/Byfl/commits?author=eanger).
 
 * ![Christine Sweene](https://avatars.githubusercontent.com/cmahrens?s=32) Christine Sweeney (LANL)
 
   Initial implementation of binary data output.  Initial implementation of SQL database integration.<br />
-  See [_Git commit log_](https://github.com/losalamos/Byfl/commits?author=cmahrens).
+  See [_Git commit log_](https://github.com/lanl/Byfl/commits?author=cmahrens).
 
 * ![Christoph Junghans](https://avatars.githubusercontent.com/junghans?s=32) Christoph Junghans (LANL)
 
   [Travis CI](https://travis-ci.org/losalamos/Byfl) integration.  [Gentoo packaging](https://packages.gentoo.org/package/sys-devel/byfl).  Git consulting.<br />
-  See [_Git commit log_](https://github.com/losalamos/Byfl/commits?author=junghans).
+  See [_Git commit log_](https://github.com/lanl/Byfl/commits?author=junghans).
 
 * Chris Daley (NERSC)
 
   Multiple detailed bug reports<br />
-  See [_Git issue log_](https://github.com/losalamos/Byfl/issues?utf8=%E2%9C%93&q=author%3Acdaley).
+  See [_Git issue log_](https://github.com/lanl/Byfl/issues?utf8=%E2%9C%93&q=author%3Acdaley).

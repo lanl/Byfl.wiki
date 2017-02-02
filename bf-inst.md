@@ -101,4 +101,4 @@ Scott Pakin, _pakin@lanl.gov_
 # See also
 
 ar(1), [bf-clang](bf-clang)(1), clang(1), opt(1),
-[the Byfl README file](https://github.com/losalamos/Byfl/blob/master/README.md)
+[the Byfl README file](https://github.com/lanl/Byfl/blob/master/README.md)

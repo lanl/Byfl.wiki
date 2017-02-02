@@ -329,4 +329,4 @@ Scott Pakin, _pakin@lanl.gov_
 # See also
 
 clang++(1),
-[the Byfl home page](https://github.com/losalamos/Byfl)
+[the Byfl home page](https://github.com/lanl/Byfl)
