@@ -79,6 +79,7 @@ Byfl uses [Travis CI](https://travis-ci.org/) for a third-party check that the c
 Byfl branch | Build status
 ----------- | ------------
 [master](https://github.com/lanl/Byfl) | [![Build status for Byfl master](https://travis-ci.org/lanl/Byfl.svg?branch=master)](https://travis-ci.org/lanl/Byfl)
+[llvm-4.0](https://github.com/lanl/Byfl/tree/llvm-4.0) | [![Build status for Byfl llvm-4.0](https://travis-ci.org/lanl/Byfl.svg?branch=llvm-4.0)](https://travis-ci.org/lanl/Byfl)
 [llvm-3.9](https://github.com/lanl/Byfl/tree/llvm-3.9) | [![Build status for Byfl llvm-3.9](https://travis-ci.org/lanl/Byfl.svg?branch=llvm-3.9)](https://travis-ci.org/lanl/Byfl)
 [llvm-3.8](https://github.com/lanl/Byfl/tree/llvm-3.8) | [![Build status for Byfl llvm-3.8](https://travis-ci.org/lanl/Byfl.svg?branch=llvm-3.8)](https://travis-ci.org/lanl/Byfl)
 [llvm-3.7](https://github.com/lanl/Byfl/tree/llvm-3.7) | [![Build status for Byfl llvm-3.7](https://travis-ci.org/lanl/Byfl.svg?branch=llvm-3.7)](https://travis-ci.org/lanl/Byfl)
