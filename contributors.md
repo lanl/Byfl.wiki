@@ -35,3 +35,8 @@ Contributors
 
   Multiple detailed bug reports<br />
   See [_Git issue log_](https://github.com/lanl/Byfl/issues?utf8=%E2%9C%93&q=author%3Acdaley).
+
+* ![David Poliakoff](https://avatars.githubusercontent.com/DavidPoliakoff?s=32) David Poliakoff (LLNL)
+
+  Patch to get Byfl to build under LLVM 4.0<br />
+  See [_Pull requests_](https://github.com/lanl/Byfl/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3ADavidPoliakoff)
