@@ -29,6 +29,7 @@ These all contain pretty much the same information.  Take your pick.
 
   * [`bf-clang`](bf-clang) wraps the Clang C compiler.
   * [`bf-clang++`](bf-clang--) wraps the Clang C++ compiler.
+  * [`bf-flang`](bf-flang) wraps the Flang Fortran compiler.
   * [`bf-gcc`](bf-gcc) wraps the GNU C compiler.
   * [`bf-g++`](bf-g--) wraps the GNU C++ compiler.
   * [`bf-gfortran`](bf-gfortran) wraps the GNU Fortran compiler.
