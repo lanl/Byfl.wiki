@@ -238,7 +238,7 @@ previous integer multiplication (i.e., `A = (B + C) XOR (D * E)`).
 Use of **-bf-unique-bytes** consumes one bit of memory per unique
 address referenced by the program.
 
-Use of **-bf-mem-footprint** consumes 8 bytes of memory per unique
+Use of **-bf-mem-footprint** consumes 8&nbsp;bytes of memory per unique
 address referenced by the program.
 
 A _basic block_ is a unit of code that can be entered only at the
