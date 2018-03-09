@@ -77,7 +77,3 @@ Byfl branch | Build status
 [llvm-5.0](https://github.com/lanl/Byfl/tree/llvm-5.0) | [![Build status for Byfl llvm-5.0](https://travis-ci.org/lanl/Byfl.svg?branch=llvm-5.0)](https://travis-ci.org/lanl/Byfl)
 [llvm-4.0](https://github.com/lanl/Byfl/tree/llvm-4.0) | [![Build status for Byfl llvm-4.0](https://travis-ci.org/lanl/Byfl.svg?branch=llvm-4.0)](https://travis-ci.org/lanl/Byfl)
 [llvm-3.9](https://github.com/lanl/Byfl/tree/llvm-3.9) | [![Build status for Byfl llvm-3.9](https://travis-ci.org/lanl/Byfl.svg?branch=llvm-3.9)](https://travis-ci.org/lanl/Byfl)
-[llvm-3.8](https://github.com/lanl/Byfl/tree/llvm-3.8) | [![Build status for Byfl llvm-3.8](https://travis-ci.org/lanl/Byfl.svg?branch=llvm-3.8)](https://travis-ci.org/lanl/Byfl)
-[llvm-3.7](https://github.com/lanl/Byfl/tree/llvm-3.7) | [![Build status for Byfl llvm-3.7](https://travis-ci.org/lanl/Byfl.svg?branch=llvm-3.7)](https://travis-ci.org/lanl/Byfl)
-[llvm-3.6](https://github.com/lanl/Byfl/tree/llvm-3.6) | [![Build status for Byfl llvm-3.6](https://travis-ci.org/lanl/Byfl.svg?branch=llvm-3.6)](https://travis-ci.org/lanl/Byfl)
-[llvm-3.5](https://github.com/lanl/Byfl/tree/llvm-3.5) | [![Build status for Byfl llvm-3.5](https://travis-ci.org/lanl/Byfl.svg?branch=llvm-3.5)](https://travis-ci.org/lanl/Byfl)
