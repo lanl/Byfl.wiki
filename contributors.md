@@ -6,7 +6,7 @@ Contributors
   Project creator and lead.  Core development.<br />
   See [_Git commit log_](https://github.com/lanl/Byfl/commits?author=spakin).
 
-* ![Pat McCormick](https://avatars.githubusercontent.com/pmccormick?s=32) Pat McCormick (LANL)
+* Pat McCormick (LANL)
 
   Program management.  Idea for and initial implementation of the instruction-mix histogram and the per-data-type load/store tallies.<br />
   See [_Git commit log_](https://github.com/lanl/Byfl/commits?author=pmccormick).
@@ -40,3 +40,8 @@ Contributors
 
   Patch to get Byfl to build under LLVM 4.0<br />
   See [_Pull requests_](https://github.com/lanl/Byfl/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3ADavidPoliakoff)
+
+* Li Tang (LANL)
+
+  Modifications to make Byfl work with Clang/LLVM 9, 10, 11, 12, and 13<br />
+  See [_Git commit log_](https://github.com/lanl/Byfl/commits?author=ltang85).
